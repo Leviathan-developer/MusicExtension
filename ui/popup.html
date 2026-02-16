@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🎵 Music Player</h1>
+
+    <div class="song-info">
+      <div class="song-title" id="songTitle">No track selected</div>
+      <div class="song-artist" id="songArtist">Add files to get started</div>
+    </div>
+
+    <div class="progress-bar-container" id="progressContainer">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+
+    <div class="time-labels">
+      <span id="currentTime">0:00</span>
+      <span id="totalTime">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="prevBtn">⏮ Prev</button>
+      <button class="btn main" id="playPauseBtn">▶ Play</button>
+      <button class="btn" id="nextBtn">Next ⏭</button>
+    </div>
+
+    <div class="playlist-header">
+      <span id="playlistCount">0 tracks</span>
+      <button class="btn" id="addFilesBtn">+ Add Files</button>
+    </div>
+
+    <div class="playlist-list" id="playlistList">
+      <div class="playlist-empty" id="emptyState">Click Add Files to load music</div>
+    </div>
+
+  </div>
+
+  <input type="file" id="fileInput" multiple accept="audio/*">
+  <script src="../logic/popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Music Player",
+  "version": "1.0",
+  "description": "Play local music files in the background",
+  "permissions": ["offscreen"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "ui/popup.html"
+  }
+}
